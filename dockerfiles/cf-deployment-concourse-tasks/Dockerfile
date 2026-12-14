@@ -1,6 +1,6 @@
 FROM golang:1.27.4-bookworm
 
-ENV bbl_version 9.0.54
+ENV bbl_version 9.0.55
 ENV bosh_cli_version 7.11.4
 ENV cf_cli_version 8.19.0
 ENV gh_cli_version 2.107.0
