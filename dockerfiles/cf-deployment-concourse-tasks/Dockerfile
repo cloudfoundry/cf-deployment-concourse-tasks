@@ -1,7 +1,7 @@
 FROM golang:1.27.5-bookworm
 
 ENV bbl_version 9.0.55
-ENV bosh_cli_version 7.11.4
+ENV bosh_cli_version 7.11.5
 ENV cf_cli_version 8.19.0
 ENV gh_cli_version 2.108.0
 ENV credhub_cli_version 2.9.65
