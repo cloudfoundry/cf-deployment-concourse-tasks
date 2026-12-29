@@ -8,6 +8,9 @@ resources:
     private_key: ((ard_wg_gitbot_ssh_key.private_key))
     paths:
     - dockerfiles/cf-deployment-concourse-tasks/Dockerfile
+    commit_filter:
+      exclude:
+      - '\[automated tool version bump\]'
 
 - name: bbl-github-release
   type: github-release
@@ -163,7 +166,7 @@ jobs:
         RELINT_CA_CERTIFICATE: ((relint_ca.certificate))
         PREVIOUS_RELINT_CA_CERTIFICATE: ""
       push: true
-  - put: cf-deployment-concourse-tasks-dockerfile
+  - put: cf-deployment-concourse-tasks
     params:
       repository: cf-deployment-concourse-tasks-updated
       rebase: true
