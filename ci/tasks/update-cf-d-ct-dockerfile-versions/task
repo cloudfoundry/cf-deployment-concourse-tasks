@@ -18,7 +18,7 @@ pushd cf-deployment-concourse-tasks
     git config user.email "app-deployments@cloudfoundry.org"
     git add .
     git commit --allow-empty \
-    -m "Update Dockerfile"
+    -m "Update Dockerfile tool versions [automated tool version bump]"
   fi
 popd
 
